@@ -1,0 +1,42 @@
+main {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+/* vertical separator only */
+#selected {
+  border-left: 2px solid #e0e0e0;
+  padding-left: 24px; /* space from the line */
+}
+
+/* Make the UL shrink-wrap to its widest item */
+.parties {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: max-content; /* key: width equals longest item */
+}
+
+/* Each name looks like a boxed “pill” */
+.parties li a {
+  display: block; /* clickable box */
+  white-space: nowrap; /* keep names on one line */
+  padding: 10px 12px;
+  outline: 2px solid #ccc;
+
+  border-radius: 10px;
+  text-decoration: none;
+  color: inherit;
+  background: #e2e2e2;
+  margin-block: 6px; /* vertical spacing between boxes */
+}
+
+.parties li a:hover {
+  outline-color: #4b4b4b;
+}
+.parties li a:focus-visible {
+  outline: 3px solid #0b5fff;
+  outline-offset: 3px;
+}
